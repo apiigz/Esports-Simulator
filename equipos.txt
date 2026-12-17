@@ -1,0 +1,13 @@
+TITULAR;LOL-01;9z Team;League of Legends;Letoox;5;CONFIRMADO;100;LLA;0
+TITULAR;LOL-02;Isurus Gaming;League of Legends;qoalardo;5;CONFIRMADO;100;LLA;0
+TITULAR;LOL-03;Furious Gaming;League of Legends;lucalov3rs;5;CONFIRMADO;100;LLA;0
+TITULAR;VAL-01;KRÜ;Valorant;kunii;6;CONFIRMADO;100;LLA;0
+ACADEMIA;VAL-02;MiBR Academy;Valorant;colda;6;CONFIRMADO;100;18;0
+ACADEMIA;VAL-03;9z Academy;Valorant;geng frieren;5;CONFIRMADO;100;21;0
+TITULAR;RL-01;9z;Rocket League;lesio;6;CONFIRMADO;100;LLA;0
+TITULAR;RL-02;Monster;Rocket League;plazzz;6;CONFIRMADO;100;LLA;0
+TITULAR;RL-03;Shark;Rocket League;lukaza;5;CONFIRMADO;100;LLA;0
+EXHIBICION;CS2-01;RTT100;Counter-Strike 2;straka;6;PENDIENTE;100;Twitch
+EXHIBICION;CS2-02;Coscu Army;Counter-Strike 2;Gon;5;PENDIENTE;100;Twitch
+TITULAR;CS2-03;Furia;Counter-Strike 2;fallen;6;CONFIRMADO;100;LLA;0
+TITULAR;LOL-04;Coscu Army;League of Legends;csz;6;CONFIRMADO;100;LLA;0
