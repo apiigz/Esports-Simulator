@@ -1,5 +1,5 @@
 **EJECUCIÓN PASO A PASO**
-1. Clonar el repositorio: Click derecho en el escritorio > git bash > copiar: git clone https://github.comhttps://github.com/apiigz/HaxLauncher-DS-WU.git > SHIFT + INSERT en git bash.
+1. Clonar el repositorio: Click derecho en el escritorio > git bash > copiar: git clone https://github.com/apiigz/Esports-Simulator.git > SHIFT + INSERT en git bash.
 2. Abrir el proyecto en Apache NetBeans.
 3. Una vez dentro ejecutarla (construirla y depurarla). 
 4. Por defecto "equipos.txt" tiene datos ya cargados, así que en el primer cuadro te preguntará si querés o no continuar con estos datos.
